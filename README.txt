@@ -1,1 +1,1 @@
-TYOM V2 prototype. Extract all files into one folder and open index.html. Keep existing live repository unchanged until review. The local resources.js supplied previously is copied unchanged. Additional photographs and verified film/education details can be added later. To publish after approval, back up existing repository and upload all site files to its root.
+TYOM V2.1. Upload all extracted files to the root of Tyompreview, replacing same-named files. Keep original live repository unchanged. Resources and library scripts retained. Test all links and prompt buttons online.
